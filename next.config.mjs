@@ -1,8 +1,4 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
-  experimental: {
-    outputFileTracingRoot: "c:\\Users\\moham\\Desktop\\portfolio",
-  },
-};
+const nextConfig = {};
 
 export default nextConfig;
