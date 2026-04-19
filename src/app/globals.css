@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  
+  --animate-fade-in: fade-in 0.5s ease-out forwards;
+  --animate-slide-up: slide-up 0.5s ease-out forwards;
+}
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #09090b;
+
+    --primary: #6d28d9; /* vibrant purple */
+    --primary-foreground: #f8fafc;
+    
+    --muted: #f1f5f9;
+    --muted-foreground: #64748b;
+    
+    --card: #ffffff;
+    --card-foreground: #09090b;
+    --border: #e2e8f0;
+  }
+
+  .dark {
+    --background: #000000;
+    --foreground: #f0f0f0;
+
+    --primary: #a78bfa; /* glowing light purple */
+    --primary-foreground: #1e1e1e;
+    
+    --muted: #1f2937;
+    --muted-foreground: #9ca3af;
+
+    --card: #0a0a0a;
+    --card-foreground: #f0f0f0;
+    --border: #27272a;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
